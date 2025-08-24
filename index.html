@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Loan Project</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="media.css">
+</head>
+<body>
+    <header>
+        <div class="header-wrapper">
+            <div class="container">
+                <div class="header-flex">
+                    <div id="menu-tiger" class="menu-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"><path fill="currentColor" fill-rule="evenodd" d="M3 16h18v2H3zm0-5h18v2H3zm0-5h18v2H3z"/></svg>
+                    </div>
+                    <div class="navbar-brand">
+                        <a href="#"><img src="/images/logo.png" alt=""></a>
+                    </div>
+                    <nav id="main-menu" class="header-center-menu">
+                        <ul class="menu">
+                            <li><a href="#" class="active">Home</a></li>
+                            <li><a href="#">About</a></li>
+                            <li><a href="#">Destination</a></li>
+                            <li><a href="#">My Blog</a></li>
+                            <li><a href="#">Products</a></li>
+                            <li><a href="#">FAQ’s</a></li>
+                    </nav>
+                    <div class="header-right-menu">
+                        <a >Contact</a>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </header>
+
+
+<main>
+    <section class="banner">
+        <div class="banner-wrapper">
+            <div class="container">
+                <div class="banner-flex">
+               <div class="banner-left">
+                <div class="banner-left-content">
+                    <h1>Find Your Perfect <span>Loan</span></h1>
+                    <p>Integer lectus diam, ultrices mollis urna vel, euismod commodo libero. Aenean quis erat in nisl finibus condimentum.</p>
+                    <a>Apply Now</a>
+                </div>
+               </div>
+               <div class="banner-right">
+                <div class="form-wrap">
+                    <span>sign up for my weekly Mindset & Markets Newsletter?</span>
+                    <form action="">               
+                    <div class="form-row">
+                        <input type="text" name="name" placeholder="Name">  
+                        <input type="text" name="number"  placeholder="Phone">
+                    </div>
+                    <input type="email" name="email"  placeholder="Email">
+                    <textarea placeholder="Message" name="Message" ></textarea>
+                    <div class="btn">
+                        <button type="submit">Submit</button>
+                    </div>
+                    
+                    </form>
+                </div>
+               </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="team-section cmn-gap">
+        <div class="team-wrapper">
+            <div class="container">
+                <div class="team-flex">
+                    <div class="team-left">
+                        <div class="team-img">
+                            <img src="/images/Mask group (19).png" alt="team-img">
+                        </div>
+                    </div>
+                    <div class="team-right">
+                        <div class="team-content">
+                            <h2 class="header-2">About Our <span>Team</span> </h2>
+                            <p>Jimmy is a former Naval Submariner and a veteran of the Gulf War, serving from 1996-2004 as well as three tours in the Persian Gulf. Following his time in the Navy, he worked in broadcast journalism for several years as a backpack reporter, and all in one...</p>
+                            <a class="cmn-btn">Read More</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="product-section cmn-gap">
+        <div class="product-wrapper">
+            <div class="container">
+                <div class="product-child">
+                    <div class="product-upper-text">
+                        <h2 class="header-2">The Loan <span>Products</span> </h2>
+                        <p >elementum dolor vehicula, tincidunt lectus. Nullam sed mi molestie, elementum neque eget, accumsan ante. Duis sagittis neque id urna malesuada mattis.</p>
+                    </div>
+                    <div class="product-flex">
+                        <div class="product-box">
+                            <div class="product-img">
+                                <img src="/images/Mask group (20).png" alt="">
+                            </div>
+                            <div class="product-inner-text">
+                                <p>Nunc accumsan mi sed eros vestibulum,</p>
+                            </div>
+                        </div>
+                        <div class="product-box">
+                            <div class="product-img">
+                                <img src="/images/Mask group (21).png" alt="">
+                            </div>
+                            <div class="product-inner-text">
+                                <p>Nunc accumsan mi sed eros vestibulum,</p>
+                            </div>
+                        </div>
+                        <div class="product-box">
+                            <div class="product-img">
+                                <img src="/images/Mask group (20).png" alt="">
+                            </div>
+                            <div class="product-inner-text">
+                                <p>Nunc accumsan mi sed eros vestibulum,</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="product-btn">
+                        <a class="cmn-btn">Read More</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+</main>
+
+
+<footer>
+    <div class="footer-wrappper">
+        <div class="footer-img-overlay-color">
+            <div class="container">
+                <div class="footer-logo">
+                    <a href="#">
+                        <img src="/images/footer-logo.png" alt="">
+                    </a>
+                </div>
+                <div class="footer-copyright">
+                    <p>© 2025 Everetts Lending. All Rights Reserved | <a href="#">Privacy policy</a></p>
+                </div>
+            </div>
+        </div>
+    </div>
+</footer>
+
+
+<script>
+  const menuIcon = document.getElementById("menu-tiger");
+  const mainMenu = document.getElementById("main-menu");
+  menuIcon.addEventListener("click", () => {
+    mainMenu.classList.toggle("show-menu");
+    menuIcon.classList.toggle("open");
+      if(menuIcon.classList.contains('open')){
+     menuIcon.innerHTML = `
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+          <path fill="currentColor" d="M18.3 5.71a1 1 0 0 0-1.41 0L12 10.59 7.11 5.7A1 1 0 1 0 5.7 7.11L10.59 12l-4.89 4.89a1 1 0 1 0 1.41 1.41L12 13.41l4.89 4.89a1 1 0 0 0 1.41-1.41L13.41 12l4.89-4.89a1 1 0 0 0 0-1.4Z"/>
+        </svg>`;
+        menuIcon.querySelector('svg').style.border='none' 
+    }else{
+    menuIcon.innerHTML=`<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"><path fill="currentColor" fill-rule="evenodd" d="M3 16h18v2H3zm0-5h18v2H3zm0-5h18v2H3z"/>
+</svg>`
+    }
+});
+    
+  
+</script>
+</body>
+</html>

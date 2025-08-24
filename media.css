@@ -1,0 +1,127 @@
+@media (max-width: 576px) {
+.cmn-gap{
+  padding:  85px 0;
+}
+  /* --------Header Part------------- */
+  .header-wrapper{
+    min-height: 50px;
+    padding: 10px 0;
+  }
+  .header-flex {
+    justify-content: space-between;
+  }
+ .navbar-brand{
+  max-width: 150px;
+ }
+
+  /* Hide center menu by default */
+  .header-center-menu {
+    position: absolute;
+    top: 100%;
+    left: -100%;
+    width: 100%;
+    background: white;
+    padding: 15px 0;
+    height: 100vh;
+    box-shadow: 0px 4px 6px rgba(0,0,0,0.1);
+    flex-direction: column;
+    visibility: hidden;
+    transition: .3s;
+    opacity: 0;
+  }
+  .show-menu{
+  left: 0;
+  visibility: visible;
+  opacity: 1;
+  }
+  .header-center-menu ul {
+    flex-direction: column;
+    gap: 20px;
+    margin: 0 auto;
+    align-items: center;
+  }
+  .header-center-menu li a {
+    font-size: 16px;
+    font-weight: 500;
+    color: var(--secondary-color);
+  }
+  /* Show menu icon */
+  .menu-icon {
+    display: block;
+  }
+  .header-right-menu a {
+    padding: 10px 15px;
+    font-size: 14px;
+  }
+
+
+  /* --------banner Part------------- */
+ .banner-flex{
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+ }
+  .banner-left-content{
+    margin-bottom: 30px;
+  }
+ .banner-left-content p{
+ font-size: 18px;
+ }
+ .banner-left-content h1{
+  font-size: 50px;
+  margin-bottom: 10px;
+ }
+ .banner-right .form-wrap{
+  max-width: 380px;
+  padding:15px 20px;
+ }
+ .form-wrap span{
+  font-size: 20px;
+ }
+ .form-wrap form input[name='name'], .form-wrap form input[name='number']{
+  max-width: 48%;
+ }
+ .form-wrap form input[type=text],.form-wrap form input[type=email],.form-wrap form textarea, .form-wrap form button[type=submit]
+ {
+  font-size: 15px;
+ }
+  .form-wrap form .btn{
+    margin: 0 auto;
+  }
+ .form-wrap form button{
+    font-size: 13px;
+    padding: 18.5px 145px;
+    border: none;
+    border-radius: 10px;
+}
+ .team-flex{
+  flex-direction: column;
+ }
+ .team-content h2, .header-2 {
+    font-size: 40px;
+    line-height: 60px;
+    margin-bottom: 35px;
+}
+.team-content p{
+  font-size: 13px;
+}
+.team-content a,.cmn-btn{
+  font-size: 15px;
+  padding: 15px 30px;
+}
+ .product-flex{
+  flex-direction: column;
+ }
+ .product-upper-text p{
+  font-size: 15px;
+ }
+ .product-inner-text p{
+  font-size: 18px;
+ }
+ .footer-copyright{
+ font-size: 15px;
+ }
+ .footer-logo a{
+ max-width: 60%;
+ }
+}
